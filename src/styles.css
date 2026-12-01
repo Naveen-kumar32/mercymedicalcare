@@ -3765,10 +3765,12 @@ html:not(.no-motion) .m-ph:not(.is-go) :is(.m-ph__crumbs, .m-ph__text, .m-ph__ac
     min-height: 0;
   }
   .m-steps__media {
-    height: 60vh;
-    order: -1;
+    height: 52vh;
+    margin-top: 36px;
   }
-  .m-steps__pic:not(:first-child) {
+  /* phones: no pinned sequence, so just the first photo (the counter is the box's first child,
+     hence first-of-type — figures only) */
+  .m-steps__pic:not(:first-of-type) {
     display: none;
   }
   .m-steps__count {
